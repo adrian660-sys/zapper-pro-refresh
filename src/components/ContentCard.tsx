@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { HomeCard } from "@/lib/content";
+import { normalizeImageUrl } from "@/lib/sanitize";
 
 type ContentCardProps = {
   card: HomeCard;
@@ -11,18 +11,19 @@ const PLACEHOLDER =
 
 export function ContentCard({ card }: ContentCardProps) {
   const href = card.url.startsWith("/") ? card.url : `/${card.url}`;
-  const imageSrc = card.image || PLACEHOLDER;
+  const imageSrc = normalizeImageUrl(card.image) || PLACEHOLDER;
 
   return (
     <article className="content-card">
       <Link href={href} className="content-card-image-wrap">
-        <Image
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
           src={imageSrc}
           alt=""
           width={400}
           height={240}
           className="content-card-image"
-          unoptimized
+          loading="lazy"
         />
       </Link>
       <div className="content-card-body">
@@ -33,8 +34,8 @@ export function ContentCard({ card }: ContentCardProps) {
           <p className="content-card-desc">{card.description}</p>
         ) : null}
         <Link href={href} className="content-card-link">
-          Preberi ve?
-          <span aria-hidden>?</span>
+          {"Preberi ve\u010d"}
+          <span aria-hidden>{"\u2192"}</span>
         </Link>
       </div>
     </article>

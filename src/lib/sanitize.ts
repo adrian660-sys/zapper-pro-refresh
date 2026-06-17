@@ -46,6 +46,8 @@ const ALLOWED_ATTR = [
   "loading",
 ];
 
+const ZAPPER_ORIGIN = "https://zapper-pro.si";
+
 export function sanitizeHtml(html: string): string {
   let cleaned = html
     .replace(/\[vc_[^\]]*\]/gi, "")
@@ -59,9 +61,31 @@ export function sanitizeHtml(html: string): string {
     ALLOWED_ATTR,
   });
 
-  cleaned = cleaned
-    .replace(/https:\/\/zapper-pro\.si/g, "")
-    .replace(/href="\/\//g, 'href="https://');
+  // Internal links only — do NOT strip domain from img src
+  cleaned = cleaned.replace(
+    /href="https:\/\/zapper-pro\.si/g,
+    'href="'
+  );
+  cleaned = cleaned.replace(/href="\/\//g, 'href="https://');
+
+  // Fix images that lost their domain (legacy bad export)
+  cleaned = cleaned.replace(
+    /src="\/wp-content\//g,
+    `src="${ZAPPER_ORIGIN}/wp-content/`
+  );
+
+  // Relative image paths from WP
+  cleaned = cleaned.replace(
+    /src="\/images\//g,
+    'src="/images/'
+  );
 
   return cleaned;
+}
+
+export function normalizeImageUrl(url: string | null): string | null {
+  if (!url) return null;
+  if (url.startsWith("http://") || url.startsWith("https://")) return url;
+  if (url.startsWith("/")) return url;
+  return `/${url}`;
 }

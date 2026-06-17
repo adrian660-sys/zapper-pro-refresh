@@ -468,6 +468,8 @@ img {
 .page-content.prose img {
   border-radius: var(--radius);
   margin: 1rem 0;
+  max-width: 100%;
+  height: auto;
 }
 
 .page-content-empty {

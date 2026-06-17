@@ -18,11 +18,10 @@ export function DemoNotice({ title, description, liveUrl }: DemoNoticeProps) {
         rel="noopener noreferrer"
         className="btn btn-primary"
       >
-        Odpri na obstoje?i strani
+        {"Odpri na obstoje\u010di strani"}
       </a>
       <p className="demo-notice-note">
-        Ta razli?ica je stati?en predogled. Interaktivne funkcije (prijava, forum,
-        nakup) so na{" "}
+        {"Ta razli\u010dica je stati\u010den predogled. Interaktivne funkcije (prijava, forum, nakup) so na "}
         <Link href="https://zapper-pro.si" target="_blank" rel="noopener noreferrer">
           zapper-pro.si
         </Link>

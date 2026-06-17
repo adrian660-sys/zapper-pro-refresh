@@ -65,13 +65,17 @@ export default async function DynamicPage({ params }: PageProps) {
           {isCommunityPath(routePath) ? (
             <DemoNotice
               title="Skupnost Zapper-Pro"
-              description="Forum, skupine, sporo?ila in prijava so interaktivne funkcije, ki v demo prototipu niso vklju?ene. Celotna skupnost je na voljo na obstoje?i spletni strani."
+              description={
+                "Forum, skupine, sporo\u010dila in prijava so interaktivne funkcije, ki v demo prototipu niso vklju\u010dene. Celotna skupnost je na voljo na obstoje\u010di spletni strani."
+              }
               liveUrl={liveUrl}
             />
           ) : isShopPath(routePath) ? (
             <DemoNotice
               title="Spletna trgovina"
-              description="Nakup in checkout sta na voljo na obstoje?i WooCommerce trgovini. Spodaj je prikazana vsebina strani."
+              description={
+                "Nakup in checkout sta na voljo na obstoje\u010di WooCommerce trgovini. Spodaj je prikazana vsebina strani."
+              }
               liveUrl={liveUrl}
             />
           ) : null}
