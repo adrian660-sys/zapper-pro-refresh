@@ -1,0 +1,74 @@
+[
+  { "label": "Domov", "href": "/" },
+  {
+    "label": "Zapper Info",
+    "href": "/zapper/",
+    "children": [
+      { "label": "Kaj je Zapper?", "href": "/kaj-je-zapper/" },
+      { "label": "Frekven\u010dna Tehnologija", "href": "/frekvencna-tehnologija/" },
+      {
+        "label": "Zgodovina Zapperja",
+        "href": "/zgodovina-zapperja/",
+        "children": [
+          {
+            "label": "Jacques-Arsene d'Arsonval",
+            "href": "/zgodovina-zapperja/jacques-arsene-darsonval/"
+          },
+          {
+            "label": "Georges Lakhovsky",
+            "href": "/zgodovina-zapperja/georges-lakhovsky/"
+          },
+          {
+            "label": "Dr. Royal Raymond Rife",
+            "href": "/zgodovina-zapperja/dr-royal-raymond-rife/"
+          }
+        ]
+      },
+      { "label": "Osnovni pojmi o Zapperju", "href": "/osnovni-pojmi-o-zapperju/" }
+    ]
+  },
+  {
+    "label": "Delovanje & Frekvence",
+    "href": "/delovanje/",
+    "children": [
+      { "label": "Zapper-Pro", "href": "/delovanje/zapper-pro/" },
+      { "label": "Delovanje Zapperja", "href": "/delovanje/delovanje-zapperja/" },
+      {
+        "label": "Zapper-Pro & 11. Harmonic Resonance Frequency",
+        "href": "/frekvencna-tehnologija/zapper-pro-11-harmonic-resonance-frequency/"
+      },
+      { "label": "F-Gen", "href": "/delovanje/f-gen/" },
+      { "label": "S-zapp \u2013 skalarna energija", "href": "/delovanje/s-zapp/" },
+      {
+        "label": "E.T.D.F.L. \u2013 slovenska izdaja",
+        "href": "/delovanje/e-t-d-f-l-slovenska-izdaja/"
+      },
+      { "label": "Frekvence Meridianov", "href": "/frekvence-meridianov/" }
+    ]
+  },
+  {
+    "label": "Skupnost Zapper-Pro",
+    "href": "/skupnost-zapper-pro/",
+    "children": [
+      { "label": "Forum", "href": "/skupnost-zapper-pro/forum/" },
+      { "label": "Skupine", "href": "/skupnost-zapper-pro/skupine/" },
+      { "label": "Sporo\u010dila", "href": "/skupnost-zapper-pro/sporocila/" },
+      { "label": "Dru\u017ebeni zid", "href": "/skupnost-zapper-pro/druzbeni-zid/" },
+      { "label": "Prijava", "href": "/skupnost-zapper-pro/prijava/" },
+      { "label": "Registracija", "href": "/skupnost-zapper-pro/registracija/" }
+    ]
+  },
+  { "label": "Cenik Zapper-Pro", "href": "/zapper-pro-cenik/" },
+  { "label": "Spletna Trgovina", "href": "/spletna-trgovina/" },
+  { "label": "Pogosta Vpra\u0161anja", "href": "/pogosta-vprasanja/" },
+  { "label": "Iskalnik", "href": "/iskalnik-zapper-pro-si/" },
+  {
+    "label": "O Nas",
+    "href": "/o-nas/",
+    "children": [
+      { "label": "Kontakt", "href": "/kontakt/" },
+      { "label": "ETDFL Projekt", "href": "/o-nas/etdfl-projekt/" },
+      { "label": "Schumannova Resonanca", "href": "/schumannova-resonanca/" }
+    ]
+  }
+]

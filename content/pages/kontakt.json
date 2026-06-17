@@ -1,0 +1,13 @@
+{
+  "id": 21,
+  "slug": "kontakt",
+  "path": "/kontakt/",
+  "title": "Kontakt",
+  "html": "<div id=\"pl-21\"  class=\"panel-layout\" ><div id=\"pg-21-0\"  class=\"panel-grid panel-has-style\" ><div class=\"panel-row-style panel-row-style-for-21-0\" ><div id=\"pgc-21-0-0\"  class=\"panel-grid-cell\" ><div id=\"panel-21-0-0-0\" class=\"so-panel widget widget_black-studio-tinymce widget_black_studio_tinymce panel-first-child panel-last-child\" data-index=\"0\" ><div class=\"textwidget\"><h6>MARCUS, Marko Črnivec s.p.</h6>\n<div>e-mail: info@zapper-pro.si</div>\n<div>e-mail: marko.crnivec@gmail.com</div>\n<div></div>\n<div>telefon: +386 31 320 693</div>\n</div></div></div><div id=\"pgc-21-0-1\"  class=\"panel-grid-cell\" ><div id=\"panel-21-0-1-0\" class=\"so-panel widget widget_text panel-first-child panel-last-child\" data-index=\"1\" >\t\t\t<div class=\"textwidget\"><figure id=\"attachment_4958\" aria-describedby=\"caption-attachment-4958\" style=\"width: 1024px\" class=\"wp-caption alignnone\"><img loading=\"lazy\" decoding=\"async\" class=\"size-large wp-image-4958\" src=\"https://zapper-pro.si/wp-content/uploads/2020/11/Tesla-Nikola-1024x836.jpg\" alt=\"\" width=\"1024\" height=\"836\" srcset=\"https://zapper-pro.si/wp-content/uploads/2020/11/Tesla-Nikola-1024x836.jpg 1024w, https://zapper-pro.si/wp-content/uploads/2020/11/Tesla-Nikola-300x245.jpg 300w, https://zapper-pro.si/wp-content/uploads/2020/11/Tesla-Nikola-768x627.jpg 768w, https://zapper-pro.si/wp-content/uploads/2020/11/Tesla-Nikola-1536x1253.jpg 1536w, https://zapper-pro.si/wp-content/uploads/2020/11/Tesla-Nikola-600x490.jpg 600w, https://zapper-pro.si/wp-content/uploads/2020/11/Tesla-Nikola.jpg 2048w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption id=\"caption-attachment-4958\" class=\"wp-caption-text\">Nikola Tesla</figcaption></figure>\n</div>\n\t\t</div></div></div></div></div>",
+  "excerpt": "MARCUS, Marko Črnivec s.p. e-mail: info@zapper-pro.si e-mail: marko.crnivec@gmail.com telefon: +386 31 320 693",
+  "parent": 0,
+  "featuredImage": null,
+  "date": "2015-02-18T14:46:11",
+  "modified": "2020-11-18T10:31:51",
+  "type": "page"
+}

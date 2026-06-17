@@ -1,0 +1,962 @@
+{
+  "pages": [
+    {
+      "slug": "instagram",
+      "path": "/instagram/",
+      "title": "Instagram"
+    },
+    {
+      "slug": "zapper-pro-kaizenska-filozofija-in-samozdravljenje-moc-majhnih-korakov",
+      "path": "/zapper-pro-kaizenska-filozofija-in-samozdravljenje-moc-majhnih-korakov/",
+      "title": "Zapper-Pro, Kaizenska Filozofija in Samozdravljenje: Moč Majhnih Korakov"
+    },
+    {
+      "slug": "11302-2",
+      "path": "/11302-2/",
+      "title": ""
+    },
+    {
+      "slug": "druzbeni-zid",
+      "path": "/skupnost-zapper-pro/druzbeni-zid/",
+      "title": "Družbeni zid"
+    },
+    {
+      "slug": "skupine",
+      "path": "/skupnost-zapper-pro/skupine/",
+      "title": "Skupine"
+    },
+    {
+      "slug": "sporocila",
+      "path": "/skupnost-zapper-pro/sporocila/",
+      "title": "Sporočila"
+    },
+    {
+      "slug": "forum",
+      "path": "/skupnost-zapper-pro/forum/",
+      "title": "Forum"
+    },
+    {
+      "slug": "moj-profil",
+      "path": "/skupnost-zapper-pro/moj-profil/",
+      "title": "Moj profil"
+    },
+    {
+      "slug": "prijava",
+      "path": "/skupnost-zapper-pro/prijava/",
+      "title": "Prijava"
+    },
+    {
+      "slug": "registracija",
+      "path": "/skupnost-zapper-pro/registracija/",
+      "title": "Registracija"
+    },
+    {
+      "slug": "skupnost-zapper-pro",
+      "path": "/skupnost-zapper-pro/",
+      "title": "Skupnost Zapper-Pro"
+    },
+    {
+      "slug": "test1",
+      "path": "/test1/",
+      "title": "TEST"
+    },
+    {
+      "slug": "zapper-pro-dan-odprtih-vrat",
+      "path": "/zapper-pro-dan-odprtih-vrat/",
+      "title": "Zapper-Pro – Dan Odprtih Vrat"
+    },
+    {
+      "slug": "registration-cancelled",
+      "path": "/registration-cancelled/",
+      "title": "Registration Cancelled"
+    },
+    {
+      "slug": "thank-you",
+      "path": "/thank-you/",
+      "title": "Thank You"
+    },
+    {
+      "slug": "transakcije",
+      "path": "/transakcije/",
+      "title": "Transakcije"
+    },
+    {
+      "slug": "registration-checkout",
+      "path": "/registration-checkout/",
+      "title": "Registration Checkout"
+    },
+    {
+      "slug": "facebook-objave-2022-1-del",
+      "path": "/facebook-stran-zapper-pro/facebook-objave-2022-1-del/",
+      "title": "Facebook objave 2022 – 1.del"
+    },
+    {
+      "slug": "facebook-objave-2021-1-del-2",
+      "path": "/facebook-stran-zapper-pro/facebook-objave-2021-1-del-2/",
+      "title": "Facebook objave 2021 – 1.del"
+    },
+    {
+      "slug": "starostne-spremembe-na-obrazu",
+      "path": "/staranje-in-anti-age-terapije/starostne-spremembe-na-obrazu/",
+      "title": "Starostne spremembe na obrazu"
+    },
+    {
+      "slug": "iskalnik-zapper-pro-si",
+      "path": "/iskalnik-zapper-pro-si/",
+      "title": "Iskalnik Zapper-Pro.si"
+    },
+    {
+      "slug": "11th-harmonic-resonance-frequency",
+      "path": "/frekvencna-tehnologija/11th-harmonic-resonance-frequency/",
+      "title": "11th Harmonic Resonance Frequency"
+    },
+    {
+      "slug": "zapper-pro-11-harmonic-resonance-frequency",
+      "path": "/frekvencna-tehnologija/zapper-pro-11-harmonic-resonance-frequency/",
+      "title": "Zapper-Pro & 11. Harmonic Resonance Frequency"
+    },
+    {
+      "slug": "pomembne-frekvence",
+      "path": "/pomembne-frekvence/",
+      "title": "Pomembne Frekvence"
+    },
+    {
+      "slug": "mozganski-zivci-funkcija-frekvence",
+      "path": "/mozganski-zivci-funkcija-frekvence/",
+      "title": "Možganski Živci – Funkcija & Frekvence"
+    },
+    {
+      "slug": "frequency-therapy-healing",
+      "path": "/frequency-therapy-healing/",
+      "title": "Frequency Therapy Healing"
+    },
+    {
+      "slug": "facebook-objave-2021-2-del",
+      "path": "/facebook-stran-zapper-pro/facebook-objave-2021-2-del/",
+      "title": "Facebook objave 2021 – 2.del"
+    },
+    {
+      "slug": "branje-grafa-sr",
+      "path": "/schumannova-resonanca/branje-grafa-sr/",
+      "title": "Branje Grafa SR"
+    },
+    {
+      "slug": "grafikoni",
+      "path": "/schumannova-resonanca/grafikoni/",
+      "title": "Grafikoni"
+    },
+    {
+      "slug": "umf",
+      "path": "/umf/",
+      "title": "umf"
+    },
+    {
+      "slug": "srq",
+      "path": "/srq/",
+      "title": "srq"
+    },
+    {
+      "slug": "sra",
+      "path": "/sra/",
+      "title": "sra"
+    },
+    {
+      "slug": "srf",
+      "path": "/srf/",
+      "title": "srf"
+    },
+    {
+      "slug": "shm",
+      "path": "/shm/",
+      "title": "shm"
+    },
+    {
+      "slug": "schumannova-resonanca",
+      "path": "/schumannova-resonanca/",
+      "title": "Schumannova Resonanca"
+    },
+    {
+      "slug": "frekvence-meridianov-v-sliki",
+      "path": "/frekvence-meridianov/frekvence-meridianov-v-sliki/",
+      "title": "Frekvence meridianov v sliki"
+    },
+    {
+      "slug": "zgodovina-sistema-meridianov",
+      "path": "/frekvence-meridianov/zgodovina-sistema-meridianov/",
+      "title": "Zgodovina Sistema Meridianov"
+    },
+    {
+      "slug": "akupunkturni-sistem-meridianov",
+      "path": "/frekvence-meridianov/akupunkturni-sistem-meridianov/",
+      "title": "Akupunkturni Sistem Meridianov"
+    },
+    {
+      "slug": "meridiani-v-tabeli",
+      "path": "/frekvence-meridianov/meridiani-v-tabeli/",
+      "title": "Meridiani v tabeli"
+    },
+    {
+      "slug": "frekvence-meridianov",
+      "path": "/frekvence-meridianov/",
+      "title": "Frekvence Meridianov Človeškega Telesa"
+    },
+    {
+      "slug": "f-gen",
+      "path": "/delovanje/f-gen/",
+      "title": "F-Gen"
+    },
+    {
+      "slug": "community",
+      "path": "/community/",
+      "title": "FORUMI ZAPPER-PRO.si"
+    },
+    {
+      "slug": "facebook-objave-2021-1-del",
+      "path": "/facebook-stran-zapper-pro/facebook-objave-2021-1-del/",
+      "title": "Facebook objave 2021 – 1.del"
+    },
+    {
+      "slug": "facebook-objave-2020-2-del",
+      "path": "/facebook-stran-zapper-pro/facebook-objave-2020-2-del/",
+      "title": "Facebook objave 2020 – 2.del"
+    },
+    {
+      "slug": "facebook-objave-2020-1-del",
+      "path": "/facebook-stran-zapper-pro/facebook-objave-2020-1-del/",
+      "title": "Facebook objave 2020 – 1.del"
+    },
+    {
+      "slug": "facebook-objave-2019-2-del",
+      "path": "/facebook-stran-zapper-pro/facebook-objave-2019-2-del/",
+      "title": "Facebook objave 2019 – 2.del"
+    },
+    {
+      "slug": "facebook-objave-2019-1-del",
+      "path": "/facebook-stran-zapper-pro/facebook-objave-2019-1-del/",
+      "title": "Facebook objave 2019 – 1.del"
+    },
+    {
+      "slug": "e-t-d-f-l-slovenska-izdaja",
+      "path": "/delovanje/e-t-d-f-l-slovenska-izdaja/",
+      "title": "E.T.D.F.L. – slovenska izdaja"
+    },
+    {
+      "slug": "s-zapp",
+      "path": "/delovanje/s-zapp/",
+      "title": "S-zapp – skalarna energija"
+    },
+    {
+      "slug": "drustvo-5ko",
+      "path": "/koristne-povezave/drustvo-5ko/",
+      "title": "Društvo 5KO"
+    },
+    {
+      "slug": "etdfl-projekt",
+      "path": "/o-nas/etdfl-projekt/",
+      "title": "ETDFL Projekt"
+    },
+    {
+      "slug": "koristne-povezave",
+      "path": "/koristne-povezave/",
+      "title": "Koristne Povezave"
+    },
+    {
+      "slug": "frekvencna-tehnologija",
+      "path": "/frekvencna-tehnologija/",
+      "title": "Frekvenčna Tehnologija"
+    },
+    {
+      "slug": "seo-agency-pending",
+      "path": "/seo-agency-pending/",
+      "title": "SEO AGENCY PENDING"
+    },
+    {
+      "slug": "all-in-one-seo-agency-toolbox",
+      "path": "/all-in-one-seo-agency-toolbox/",
+      "title": "all-in-one-seo-agency-toolbox"
+    },
+    {
+      "slug": "dr-royal-raymond-rife",
+      "path": "/zgodovina-zapperja/dr-royal-raymond-rife/",
+      "title": "Dr. Royal Raymond Rife"
+    },
+    {
+      "slug": "georges-lakhovsky",
+      "path": "/zgodovina-zapperja/georges-lakhovsky/",
+      "title": "Georges Lakhovsky"
+    },
+    {
+      "slug": "jacques-arsene-darsonval",
+      "path": "/zgodovina-zapperja/jacques-arsene-darsonval/",
+      "title": "Jacques-Arsene d’Arsonval"
+    },
+    {
+      "slug": "potrdila",
+      "path": "/spletna-trgovina/potrdila/",
+      "title": "potrdila"
+    },
+    {
+      "slug": "placilo-neuspesno",
+      "path": "/spletna-trgovina/placilo-neuspesno/",
+      "title": "placilo-neuspesno"
+    },
+    {
+      "slug": "placilo-uspesno",
+      "path": "/spletna-trgovina/placilo-uspesno/",
+      "title": "placilo-uspesno"
+    },
+    {
+      "slug": "varovanje-zasebnosti",
+      "path": "/varovanje-zasebnosti/",
+      "title": "Varovanje zasebnosti"
+    },
+    {
+      "slug": "pogoji-poslovanja",
+      "path": "/pogoji-poslovanja/",
+      "title": "Pogoji poslovanja"
+    },
+    {
+      "slug": "omejitev-odgovornosti",
+      "path": "/omejitev-odgovornosti/",
+      "title": "Omejitev odgovornosti"
+    },
+    {
+      "slug": "osnovni-pojmi-o-zapperju",
+      "path": "/osnovni-pojmi-o-zapperju/",
+      "title": "Osnovni pojmi o Zapperju"
+    },
+    {
+      "slug": "zgodovina-zapperja",
+      "path": "/zgodovina-zapperja/",
+      "title": "Zgodovina Zapperja"
+    },
+    {
+      "slug": "zapper",
+      "path": "/zapper/",
+      "title": "Zapper Info"
+    },
+    {
+      "slug": "kaj-je-zapper",
+      "path": "/kaj-je-zapper/",
+      "title": "Kaj je Zapper?"
+    },
+    {
+      "slug": "delovanje-zapperja",
+      "path": "/delovanje/delovanje-zapperja/",
+      "title": "Delovanje Zapperja"
+    },
+    {
+      "slug": "zapper-pro",
+      "path": "/delovanje/zapper-pro/",
+      "title": "Zapper-Pro"
+    },
+    {
+      "slug": "pogosta-vprasanja",
+      "path": "/pogosta-vprasanja/",
+      "title": "Pogosta Vprašanja"
+    },
+    {
+      "slug": "zapper-pro-cenik",
+      "path": "/zapper-pro-cenik/",
+      "title": "Cenik Zapper-Pro"
+    },
+    {
+      "slug": "najem-zapperja",
+      "path": "/najem-zapperja/",
+      "title": "Najem Zapperja"
+    },
+    {
+      "slug": "my-account",
+      "path": "/spletna-trgovina/my-account/",
+      "title": "My Account"
+    },
+    {
+      "slug": "checkout",
+      "path": "/spletna-trgovina/checkout/",
+      "title": "Checkout"
+    },
+    {
+      "slug": "cart",
+      "path": "/spletna-trgovina/cart/",
+      "title": "Cart"
+    },
+    {
+      "slug": "spletna-trgovina",
+      "path": "/spletna-trgovina/",
+      "title": "Spletna Trgovina"
+    },
+    {
+      "slug": "frequently-asked-questions",
+      "path": "/frequently-asked-questions/",
+      "title": "FAQs"
+    },
+    {
+      "slug": "delovanje",
+      "path": "/delovanje/",
+      "title": "Delovanje & Frekvence"
+    },
+    {
+      "slug": "o-nas",
+      "path": "/o-nas/",
+      "title": "O Nas"
+    },
+    {
+      "slug": "kontakt",
+      "path": "/kontakt/",
+      "title": "Kontakt"
+    },
+    {
+      "slug": "home",
+      "path": "/",
+      "title": "Domov"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "dejstva-o-krvi",
+      "path": "/dejstva-o-krvi/",
+      "title": "Dejstva o življenjski tekočini, o krvi"
+    },
+    {
+      "slug": "zapper-pro-hr",
+      "path": "/zapper-pro-hr/",
+      "title": "Zapper-Pro.hr"
+    },
+    {
+      "slug": "schumannova-resonanca",
+      "path": "/schumannova-resonanca/",
+      "title": "Schumannova resonanca"
+    },
+    {
+      "slug": "schumannova-resonanca-v-zivo",
+      "path": "/schumannova-resonanca-v-zivo/",
+      "title": "Schumannova resonanca – V ŽIVO"
+    },
+    {
+      "slug": "bitja-frekvenc",
+      "path": "/bitja-frekvenc/",
+      "title": "Bitja Frekvenc"
+    },
+    {
+      "slug": "dr-royal-raymond-rife-izreden-dokumentarec",
+      "path": "/dr-royal-raymond-rife-izreden-dokumentarec/",
+      "title": "Dr.Royal Raymond Rife – izreden dokumentarec"
+    },
+    {
+      "slug": "prediabetes-video",
+      "path": "/prediabetes-video/",
+      "title": "Prediabetes – video"
+    },
+    {
+      "slug": "etdfl-v-tiskani-obliki",
+      "path": "/etdfl-v-tiskani-obliki/",
+      "title": "ETDFL v tiskani obliki"
+    },
+    {
+      "slug": "meridiani-akupunkture",
+      "path": "/meridiani-akupunkture/",
+      "title": "Meridiani akupunkture"
+    },
+    {
+      "slug": "bownova-terapija",
+      "path": "/bownova-terapija/",
+      "title": "Bownova terapija"
+    },
+    {
+      "slug": "solfeggio-frekvence-klepet-ob-kavi",
+      "path": "/solfeggio-frekvence-klepet-ob-kavi/",
+      "title": "Solfeggio Frekvence – Klepet ob kavi"
+    },
+    {
+      "slug": "klepet-ob-kavi-solfeggio-frekvence",
+      "path": "/klepet-ob-kavi-solfeggio-frekvence/",
+      "title": "Duhovni blagoslov lestvice Solfeggio frekvenc"
+    },
+    {
+      "slug": "vse-kar-morate-vedeti-o-vnetju",
+      "path": "/vse-kar-morate-vedeti-o-vnetju/",
+      "title": "Vse, kar morate vedeti o vnetju"
+    },
+    {
+      "slug": "10-sprozilcev-vnetja-v-telesu",
+      "path": "/10-sprozilcev-vnetja-v-telesu/",
+      "title": "10 sprožilcev vnetja v telesu"
+    },
+    {
+      "slug": "clanek-na-klepet-ob-kavi-zapper-pro-kot-preventiva",
+      "path": "/clanek-na-klepet-ob-kavi-zapper-pro-kot-preventiva/",
+      "title": "Članek na Klepet ob kavi – Zapper-pro, kot preventiva"
+    },
+    {
+      "slug": "frekvence-kot-preventiva",
+      "path": "/frekvence-kot-preventiva/",
+      "title": "Frekvence kot preventiva – Klepet ob kavi"
+    },
+    {
+      "slug": "klepet-ob-kavi-03-03-2021",
+      "path": "/klepet-ob-kavi-03-03-2021/",
+      "title": "Klepet ob kavi 03.03.2021"
+    },
+    {
+      "slug": "forumi-zapper-pro",
+      "path": "/forumi-zapper-pro/",
+      "title": "Forumi Zapper-Pro"
+    },
+    {
+      "slug": "pomanjkanje-vitaminov",
+      "path": "/pomanjkanje-vitaminov/",
+      "title": "Pomanjkanje Vitaminov"
+    },
+    {
+      "slug": "bakrene-ali-karbonske-rocke",
+      "path": "/bakrene-ali-karbonske-rocke/",
+      "title": "Bakrene ali karbonske ročke?"
+    },
+    {
+      "slug": "clanek-na-klepet-ob-kavi",
+      "path": "/clanek-na-klepet-ob-kavi/",
+      "title": "Članek na Klepet ob kavi"
+    },
+    {
+      "slug": "frekvence-kot-vir-zdravja-z-znanstvenega-vidika-2",
+      "path": "/frekvence-kot-vir-zdravja-z-znanstvenega-vidika-2/",
+      "title": "Frekvence kot vir zdravja z znanstvenega vidika"
+    },
+    {
+      "slug": "klepet-ob-kavi-10-12-2020",
+      "path": "/klepet-ob-kavi-10-12-2020/",
+      "title": "Klepet ob kavi 10.12.2020"
+    },
+    {
+      "slug": "frekvence-kot-vir-zdravja-z-znanstvenega-vidika",
+      "path": "/frekvence-kot-vir-zdravja-z-znanstvenega-vidika/",
+      "title": "Frekvence kot vir zdravja z znanstvenega vidika"
+    },
+    {
+      "slug": "zapperji-in-frekvencne-liste",
+      "path": "/zapperji-in-frekvencne-liste/",
+      "title": "Zapperji in frekvenčne liste"
+    },
+    {
+      "slug": "marcus-zapper-pro",
+      "path": "/marcus-zapper-pro/",
+      "title": "MARCUS Zapper-Pro"
+    },
+    {
+      "slug": "kdo-je-bil-dr-royal-r-rife",
+      "path": "/kdo-je-bil-dr-royal-r-rife/",
+      "title": "Kdo je bil dr.Royal R. Rife?"
+    },
+    {
+      "slug": "etdfl-slovenska-izdaja",
+      "path": "/etdfl-slovenska-izdaja/",
+      "title": "ETDFL – slovenska izdaja"
+    },
+    {
+      "slug": "skalarna-plosca-s-zapp",
+      "path": "/skalarna-plosca-s-zapp/",
+      "title": "Skalarna plošča S-zapp"
+    },
+    {
+      "slug": "vitamin-d3-in-koronavirus",
+      "path": "/vitamin-d3-in-koronavirus/",
+      "title": "Vitamin D3 in koronavirus"
+    },
+    {
+      "slug": "unicevanje-rakavih-celic-z-resonancnimi-frekvencami",
+      "path": "/unicevanje-rakavih-celic-z-resonancnimi-frekvencami/",
+      "title": "Uničevanje rakavih celic z resonančnimi frekvencami"
+    },
+    {
+      "slug": "frekvence-revolucionarno-odkritje",
+      "path": "/frekvence-revolucionarno-odkritje/",
+      "title": "Frekvence: Revolucionarno odkritje"
+    },
+    {
+      "slug": "klepet-ob-kavi-dvignimo-svojo-energijo-s-frekvencami",
+      "path": "/klepet-ob-kavi-dvignimo-svojo-energijo-s-frekvencami/",
+      "title": "Klepet ob kavi: Dvignimo svojo energijo s frekvencami"
+    },
+    {
+      "slug": "clanek-na-klepetobkavi-si",
+      "path": "/clanek-na-klepetobkavi-si/",
+      "title": "Članek na klepetobkavi.si"
+    },
+    {
+      "slug": "klepet-ob-kavi",
+      "path": "/klepet-ob-kavi/",
+      "title": "Klepet ob kavi"
+    },
+    {
+      "slug": "najbolje-varovana-skrivnost-v-medicini",
+      "path": "/najbolje-varovana-skrivnost-v-medicini/",
+      "title": "Najbolje Varovana Skrivnost v Medicini"
+    },
+    {
+      "slug": "imunski-sistem",
+      "path": "/imunski-sistem/",
+      "title": "Imunski sistem"
+    },
+    {
+      "slug": "stres",
+      "path": "/stres/",
+      "title": "Stres"
+    },
+    {
+      "slug": "motnje-menstruacije",
+      "path": "/motnje-menstruacije/",
+      "title": "Motnje Menstruacije"
+    },
+    {
+      "slug": "lymska-borelioza",
+      "path": "/lymska-borelioza/",
+      "title": "Lymska Borelioza"
+    },
+    {
+      "slug": "izredno-dolgo-zivljenje",
+      "path": "/izredno-dolgo-zivljenje/",
+      "title": "Izredno dolgo življenje"
+    },
+    {
+      "slug": "bolecine-v-kolenu",
+      "path": "/bolecine-v-kolenu/",
+      "title": "Bolečine v kolenu"
+    },
+    {
+      "slug": "etdfl-seznam-frekvenc-2020-2022",
+      "path": "/etdfl-seznam-frekvenc-2020-2022/",
+      "title": "ETDFL Seznam Frekvenc 2020-2022"
+    },
+    {
+      "slug": "rastline-za-naravno-pomoc",
+      "path": "/rastline-za-naravno-pomoc/",
+      "title": "Rastline za naravno pomoč"
+    },
+    {
+      "slug": "ocene-mnenja",
+      "path": "/ocene-mnenja/",
+      "title": "Ocene & Mnenja"
+    },
+    {
+      "slug": "ciscenje-jeter-po-metodi-dr-hulde-clark",
+      "path": "/ciscenje-jeter-po-metodi-dr-hulde-clark/",
+      "title": "Čiščenje jeter po metodi dr. Hulde R. Clark"
+    },
+    {
+      "slug": "zolcni-kamni",
+      "path": "/zolcni-kamni/",
+      "title": "Žolčni kamni"
+    },
+    {
+      "slug": "jetra",
+      "path": "/jetra/",
+      "title": "Jetra"
+    },
+    {
+      "slug": "salmoneloza",
+      "path": "/salmoneloza/",
+      "title": "Salmoneloza 01.05.2020"
+    },
+    {
+      "slug": "resnicni-izziv-26-04-2020",
+      "path": "/resnicni-izziv-26-04-2020/",
+      "title": "Resnični Izziv 26.04.2020"
+    },
+    {
+      "slug": "virus-ne-izbira-14-04-2020",
+      "path": "/virus-ne-izbira-14-04-2020/",
+      "title": "Virus ne izbira 14.04.2020"
+    },
+    {
+      "slug": "dobre-vibracije-31-03-2020",
+      "path": "/dobre-vibracije-31-03-2020/",
+      "title": "Dobre Vibracije 31.03.2020"
+    },
+    {
+      "slug": "tezava-druzbe-25-01-2020",
+      "path": "/tezava-druzbe-25-01-2020/",
+      "title": "Težava družbe 25.01.2020"
+    },
+    {
+      "slug": "tezave-s-prebavo-04-01-2020",
+      "path": "/tezave-s-prebavo-04-01-2020/",
+      "title": "Težave s prebavo 04.01.2020"
+    },
+    {
+      "slug": "plesen-23-12-2019",
+      "path": "/plesen-23-12-2019/",
+      "title": "Plesen 23.12.2019"
+    },
+    {
+      "slug": "hrepenenje-po-doloceni-hrani-22-12-2019",
+      "path": "/hrepenenje-po-doloceni-hrani-22-12-2019/",
+      "title": "Hrepenenje po določeni hrani 22.12.2019"
+    },
+    {
+      "slug": "odpor-do-dolocene-hrane-13-12-2019",
+      "path": "/odpor-do-dolocene-hrane-13-12-2019/",
+      "title": "Odpor do določene hrane 13.12.2019"
+    },
+    {
+      "slug": "sladkor-06-12-2019",
+      "path": "/sladkor-06-12-2019/",
+      "title": "Sladkor 06.12.2019"
+    },
+    {
+      "slug": "skrob-02-12-2019",
+      "path": "/skrob-02-12-2019/",
+      "title": "Škrob 02.12.2019"
+    },
+    {
+      "slug": "mascobe-01-12-2019",
+      "path": "/mascobe-01-12-2019/",
+      "title": "Maščobe 01.12.2019"
+    },
+    {
+      "slug": "sol-29-11-2019",
+      "path": "/sol-29-11-2019/",
+      "title": "Sol 29.11.2019"
+    },
+    {
+      "slug": "modrost-telesa-29-11-2019-2",
+      "path": "/modrost-telesa-29-11-2019-2/",
+      "title": "Modrost Telesa 29.11.2019"
+    },
+    {
+      "slug": "prsice-21-11-2019",
+      "path": "/prsice-21-11-2019/",
+      "title": "Pršice 21.11.2019"
+    },
+    {
+      "slug": "gazirana-pijaca-po-dr-clark-18-11-2019",
+      "path": "/gazirana-pijaca-po-dr-clark-18-11-2019/",
+      "title": "Gazirana Pijača po dr.Clark 18.11.2019"
+    },
+    {
+      "slug": "crevesje-19-03-2019",
+      "path": "/crevesje-19-03-2019/",
+      "title": "Črevesje 19.03.2019"
+    },
+    {
+      "slug": "paraziti-16-03-2019",
+      "path": "/paraziti-16-03-2019/",
+      "title": "Paraziti 16.03.2019"
+    },
+    {
+      "slug": "zappicator-15-03-2019",
+      "path": "/zappicator-15-03-2019/",
+      "title": "Zappicator 15.03.2019"
+    },
+    {
+      "slug": "izvor-bolezni-13-03-2019",
+      "path": "/izvor-bolezni-13-03-2019/",
+      "title": "Izvor Bolezni 13.03.2019"
+    },
+    {
+      "slug": "nasa-vibracija-13-03-2019",
+      "path": "/nasa-vibracija-13-03-2019/",
+      "title": "Naša Vibracija 13.03.2019"
+    },
+    {
+      "slug": "imunski-sistem-26-02-2020",
+      "path": "/imunski-sistem-26-02-2020/",
+      "title": "Imunski sistem 26.02.2020"
+    },
+    {
+      "slug": "vpliv-medijev-11-02-2020",
+      "path": "/vpliv-medijev-11-02-2020/",
+      "title": "Vpliv Medijev 11.02.2020"
+    },
+    {
+      "slug": "koronavirus-iz-vuhana-10-02-2020",
+      "path": "/koronavirus-iz-vuhana-10-02-2020/",
+      "title": "Koronavirus iz Vuhana 10.02.2020"
+    },
+    {
+      "slug": "spela-vehar-07-02-2020",
+      "path": "/spela-vehar-07-02-2020/",
+      "title": "Špela Vehar 07.02.2020"
+    },
+    {
+      "slug": "certifikat-odlicnosti-04-02-2020",
+      "path": "/certifikat-odlicnosti-04-02-2020/",
+      "title": "Certifikat Odličnosti 04.02.2020"
+    },
+    {
+      "slug": "razstrupljanje-04-02-2020",
+      "path": "/razstrupljanje-04-02-2020/",
+      "title": "Razstrupljanje 04.02.2020"
+    },
+    {
+      "slug": "ali-razstrupljanje-deluje-03-02-2020",
+      "path": "/ali-razstrupljanje-deluje-03-02-2020/",
+      "title": "Ali razstrupljanje deluje? 03.02.2020"
+    },
+    {
+      "slug": "frekvencni-instrumenti-25-01-2020",
+      "path": "/frekvencni-instrumenti-25-01-2020/",
+      "title": "Frekvenčni Instrumenti 25.01.2020"
+    },
+    {
+      "slug": "pricakovanja-23-01-2020",
+      "path": "/pricakovanja-23-01-2020/",
+      "title": "Pričakovanja 23.01.2020"
+    },
+    {
+      "slug": "gripa-18-01-2020",
+      "path": "/gripa-18-01-2020/",
+      "title": "Gripa 18.01.2020"
+    },
+    {
+      "slug": "razstrupljanje-pljuc-10-01-2020",
+      "path": "/razstrupljanje-pljuc-10-01-2020/",
+      "title": "Razstrupljanje Pljuč 10.01.2020"
+    },
+    {
+      "slug": "ospice-05-01-2020",
+      "path": "/ospice-05-01-2020/",
+      "title": "Ošpice 05.01.2020"
+    },
+    {
+      "slug": "vpliv-zapperja-na-parazite-27-12-2019",
+      "path": "/vpliv-zapperja-na-parazite-27-12-2019/",
+      "title": "Vpliv Zapperja na Parazite 27.12.2019"
+    },
+    {
+      "slug": "ociscenje-27-12-2019",
+      "path": "/ociscenje-27-12-2019/",
+      "title": "Očiščenje 27.12.2019"
+    },
+    {
+      "slug": "paraziti-23-12-2019",
+      "path": "/paraziti-23-12-2019/",
+      "title": "Paraziti 23.12.2019"
+    },
+    {
+      "slug": "parazitske-okuzbe-14-12-2019",
+      "path": "/parazitske-okuzbe-14-12-2019/",
+      "title": "Parazitske okužbe 14.12.2019"
+    },
+    {
+      "slug": "virus-influenze-03-12-2019",
+      "path": "/virus-influenze-03-12-2019/",
+      "title": "Virus influenze 03.12.2019"
+    },
+    {
+      "slug": "info-02-12-2019",
+      "path": "/info-02-12-2019/",
+      "title": "Info 02.12.2019"
+    },
+    {
+      "slug": "profesionalni-zapperji-01-12-2019",
+      "path": "/profesionalni-zapperji-01-12-2019/",
+      "title": "Profesionalni Zapperji 01.12.2019"
+    },
+    {
+      "slug": "zgodovina-frekvenc-01-12-2019",
+      "path": "/zgodovina-frekvenc-01-12-2019/",
+      "title": "Zgodovina Frekvenc 01.12.2019"
+    },
+    {
+      "slug": "modrost-telesa-29-11-2019",
+      "path": "/modrost-telesa-29-11-2019/",
+      "title": "Modrost telesa 29.11.2019"
+    },
+    {
+      "slug": "resnicni-izziv-29-11-2019",
+      "path": "/resnicni-izziv-29-11-2019/",
+      "title": "Resnični izziv 29.11.2019"
+    },
+    {
+      "slug": "fibromialgija-28-11-2019",
+      "path": "/fibromialgija-28-11-2019/",
+      "title": "Fibromialgija 28.11.2019"
+    },
+    {
+      "slug": "trakulje-27-11-2019",
+      "path": "/trakulje-27-11-2019/",
+      "title": "Trakulje 27.11.2019"
+    },
+    {
+      "slug": "paraziti-25-11-2019",
+      "path": "/paraziti-25-11-2019/",
+      "title": "Paraziti 25.11.2019"
+    },
+    {
+      "slug": "bakterije-in-virusi-24-11-2019",
+      "path": "/bakterije-in-virusi-24-11-2019/",
+      "title": "Bakterije in Virusi 24.11.2019"
+    },
+    {
+      "slug": "resnicna-dejstva-o-parazitih-22-11-2019",
+      "path": "/resnicna-dejstva-o-parazitih-22-11-2019/",
+      "title": "Resnična dejstva o parazitih 22.11.2019"
+    },
+    {
+      "slug": "frekvence-organizmov-21-11-2019",
+      "path": "/frekvence-organizmov-21-11-2019/",
+      "title": "Frekvence Organizmov 21.11.2019"
+    },
+    {
+      "slug": "kalcij-2-del-19-11-2019",
+      "path": "/kalcij-2-del-19-11-2019/",
+      "title": "Kalcij 2.del 19.11.2019"
+    },
+    {
+      "slug": "kalcij-1-del-18-11-2019",
+      "path": "/kalcij-1-del-18-11-2019/",
+      "title": "Kalcij 1.del 18.11.2019"
+    },
+    {
+      "slug": "recepti-dr-clark-za-pijace-16-11-2019",
+      "path": "/recepti-dr-clark-za-pijace-16-11-2019/",
+      "title": "Recepti dr.Clark za pijače 16.11.2019"
+    },
+    {
+      "slug": "utrujenost-metljaj-16-11-2019",
+      "path": "/utrujenost-metljaj-16-11-2019/",
+      "title": "Utrujenost – metljaj 16.11.2019"
+    },
+    {
+      "slug": "utrujenost-14-11-2019",
+      "path": "/utrujenost-14-11-2019/",
+      "title": "Utrujenost 14.11.2019"
+    },
+    {
+      "slug": "diabetes-12-11-2019",
+      "path": "/diabetes-12-11-2019/",
+      "title": "Diabetes 12.11.2019"
+    },
+    {
+      "slug": "cloveski-paraziti-12-11-2019",
+      "path": "/cloveski-paraziti-12-11-2019/",
+      "title": "Človeški Paraziti 12.11.2019"
+    },
+    {
+      "slug": "glavoboli-11-11-2019",
+      "path": "/glavoboli-11-11-2019/",
+      "title": "Glavoboli 11.11.2019"
+    },
+    {
+      "slug": "stopite-v-nov-svet-09-11-2019",
+      "path": "/stopite-v-nov-svet-09-11-2019/",
+      "title": "Stopite v nov svet 09.11.2019"
+    },
+    {
+      "slug": "omejitev-odgovornosti-11-11-2019",
+      "path": "/omejitev-odgovornosti-11-11-2019/",
+      "title": "Omejitev Odgovornosti 11.11.2019"
+    },
+    {
+      "slug": "dr-hulda-r-clark-09-11-2019",
+      "path": "/dr-hulda-r-clark-09-11-2019/",
+      "title": "Dr.Hulda R. Clark 09.11.2019"
+    },
+    {
+      "slug": "prispevki-facebook-objave",
+      "path": "/prispevki-facebook-objave/",
+      "title": "Prispevki in Facebook objave"
+    }
+  ],
+  "exportedAt": "2026-06-17T14:56:43.825642+00:00"
+}
